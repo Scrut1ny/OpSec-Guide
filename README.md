@@ -127,12 +127,12 @@ https://yourdigitalrights.org/
 ---
 
 ### Quick Anonymity Solutions
-* [Redact](https://redact.dev/)
-* [Incogni](https://incogni.com/)
-* [DeleteMe](https://joindeleteme.com/)
-* [f*ck_data_brokers](https://databrokers.dev/) ([source](https://github.com/gary23w/f-ck_data_brokers))
-* [JustDeleteMe](https://justdeleteme.xyz/)
-* [Cloaked](https://www.cloaked.com/)
+- [f*ck_data_brokers](https://databrokers.dev/) - [GitHub](https://github.com/gary23w/f-ck_data_brokers)
+- [JustDeleteMe](https://justdeleteme.xyz/) - [GitHub](https://github.com/jdm-contrib/jdm)
+- [Redact](https://redact.dev/)
+- [Incogni](https://incogni.com/)
+- [DeleteMe](https://joindeleteme.com/)
+- [Cloaked](https://www.cloaked.com/)
 
 ### VoIP | SIP | Caller ID | Spoofing
 | Website | OS | Software |
