@@ -130,6 +130,7 @@ https://yourdigitalrights.org/
 * [Redact](https://redact.dev/)
 * [Incogni](https://incogni.com/)
 * [DeleteMe](https://joindeleteme.com/)
+* [f*ck_data_brokers](https://databrokers.dev/) ([source](https://github.com/gary23w/f-ck_data_brokers))
 * [JustDeleteMe](https://justdeleteme.xyz/)
 * [Cloaked](https://www.cloaked.com/)
 
