@@ -53,6 +53,7 @@
   - [dnsleaktest](https://www.dnsleaktest.com/)
   - [cloudflare test](https://www.cloudflare.com/ssl/encrypted-sni/)
   - [Do I leak?](https://www.top10vpn.com/tools/do-i-leak/)
+  - [AnonymFlow DNS leak test](https://www.anonymflow.com/en/tools/dns-leak-test)
 - Ads / tracking
   - [adblock](https://d3ward.github.io/toolz/adblock.html)
   - [canyoublockit](https://canyoublockit.com/)
