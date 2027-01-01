@@ -133,6 +133,7 @@ https://yourdigitalrights.org/
 - [Incogni](https://incogni.com/)
 - [DeleteMe](https://joindeleteme.com/)
 - [Cloaked](https://www.cloaked.com/)
+- [Noira](https://noiraprivacy.com/)
 
 ### VoIP | SIP | Caller ID | Spoofing
 | Website | OS | Software |
